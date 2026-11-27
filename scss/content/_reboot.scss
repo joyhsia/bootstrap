@@ -200,7 +200,8 @@ $reboot-mark-tokens: defaults(
   // 2. Add explicit cursor to indicate changed behavior.
   // 3. Prevent the text-decoration to be skipped.
 
-  abbr[title] {
+  abbr[title],
+  abbr[data-bs-original-title] {
     text-decoration: underline dotted; // 1
     cursor: help; // 2
     text-decoration-skip-ink: none; // 3
